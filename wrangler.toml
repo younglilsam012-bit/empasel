@@ -1,0 +1,11 @@
+name = "empasel-bot"
+main = "index.js"
+compatibility_date = "2026-12-14"
+
+# Create the database first:
+#   npx wrangler d1 create empasel
+# Then paste the database_id printed by that command.
+[[d1_databases]]
+binding = "DB"
+database_name = "empasel"
+database_id = "03c5c46e-8aa1-477e-ae7b-172be4c25199"
